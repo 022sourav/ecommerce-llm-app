@@ -1,0 +1,16 @@
+transformers
+accelerate
+torch
+torchvision
+Pillow
+datasets
+huggingface_hub
+gradio
+pandas
+numpy
+scikit-learn
+sentence-transformers
+bitsandbytes
+kagglehub
+matplotlib
+tqdm
